@@ -1,0 +1,62 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+=== SLOW ME DOWN FEATURE TEST ===
+PASS  gameplay music asset loaded
+PASS  speed-reactive wind loop loaded
+PASS  gear shift sound loaded
+PASS  wind loop configured to loop
+PASS  rhythm calibration widens the G1 timing window
+PASS  without calibration the G1 window is narrower
+PASS  quick SHIFT tap downshifts one gear
+PASS  holding SHIFT without clicks does not downshift
+PASS  releasing W brakes to a stop
+PASS  S cancels the active gear
+PASS  S brakes to a stop
+PASS  HUD brake state is active
+PASS  S reverses when the player is stationary
+PASS  reverse moves opposite the look direction
+PASS  heavy slash animation starts
+PASS  slash animation returns to the idle hand pose
+PASS  wall impact punishes high-speed contact
+PASS  wall-run attaches when airborne beside a wall at speed
+PASS  wall jump kicks up and away
+PASS  wall jump preserves gear
+PASS  slide engages at gear speed
+PASS  slide jump launches from the slide
+PASS  slide jump preserves gear
+PASS  parry negates a parryable hit
+PASS  parry stuns the attacker
+PASS  shield absorbs tier 1 swarm damage
+PASS  shield does not absorb tier 3 damage
+PASS  kinetic shockwave clears nearby enemies
+PASS  kinetic shockwave drops the player to base
+PASS  grapple pivot enters cooldown
+PASS  grapple pivot turns the velocity through 90 degrees
+PASS  gear shift leaves digital decoys
+PASS  flow state grants proximity speed bonus
+PASS  phase dash activates at gear 3
+PASS  sonic barrier deletes nearby light projectiles
+PASS  kinetic discharge clears the beam line
+PASS  overclock forces an unlocked-ineligible gear
+PASS  forced overclock sacrifices approximately 85% integrity
+PASS  forced overclock applies one-hit override
+PASS  cinematic hides the gameplay HUD
+PASS  ending the cinematic restores the gameplay HUD
+PASS  arena stage activates
+PASS  first wave spawns hostile enemies
+PASS  rootkit boss spawns
+PASS  rootkit boss has health
+PASS  boss death starts the shutdown cinematic
+PASS  shutdown escape stage activates
+PASS  shutdown wave exists
+PASS  shutdown wave gives a real head start
+PASS  player is placed on the escape vector
+PASS  escape portal exists
+PASS  reaching the portal completes the shutdown escape
+PASS  ending screen opens after escape
+--- 53 checks, 0 failures ---
+FEATURE TEST: PASS
+WARNING: 17 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 7 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

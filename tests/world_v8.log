@@ -1,0 +1,26 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+=== SLOW ME DOWN WORLD TEST ===
+PASS  slide clears the low pixel gate
+PASS  player survives the slide
+PASS  low gate blocks a runner who does not slide
+PASS  gate collision has a speed/integrity consequence
+PASS  player survives the arena gap jump
+PASS  player clears the 30 m gap at Gear 6
+PASS  crossing the gap triggers the arena
+PASS  gear 6 player is stopped by the arena wall (no tunneling)
+PASS  gear 6 wall impact is punished
+PASS  solid monolith rejects an enemy spawn
+PASS  open arena point accepts an enemy spawn
+PASS  blocked enemy spawn relocates to open space
+PASS  hunter dash steers around a solid pylon
+PASS  local steering deflects away from a wall
+PASS  predictive tracker charges and fires projectiles
+PASS  hunter actively closes and telegraphs a dash
+PASS  enemy aggression rises after the player stalls
+--- 17 checks, 0 failures ---
+WORLD TEST: PASS
+WARNING: 9 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 4 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

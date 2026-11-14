@@ -1,0 +1,51 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+=== SLOW ME DOWN SMOKE TEST ===
+PASS  main scene loads
+PASS  main menu built
+PASS  starts in menu state
+PASS  game world exists
+PASS  player exists
+PASS  hud exists
+PASS  player alive
+PASS  corridor stage active
+PASS  player spawned above floor
+PASS  W moves the player
+PASS  gear 1 activates on two alternating clicks
+PASS  gear 1 accelerates past base speed
+PASS  same-button click does not raise gear
+PASS  same-button click resets the chain
+PASS  gear 2 activates on a three-click chain
+PASS  gear 2 reaches supersonic speed
+PASS  gear 2 expands the camera FOV
+PASS  gear 3 activates on a four-click chain
+PASS  gear 3 reaches hyper speed
+PASS  gear 3 expands FOV beyond gear 2
+PASS  releasing W cancels gear
+PASS  player state syncs to base
+PASS  slide engages while moving
+PASS  slide lowers the collision capsule
+PASS  swarm enemy spawns
+PASS  slash animation starts
+PASS  light sword attack damages a swarm
+FAIL  hand returns after the slash
+PASS  shield charge enters cooldown
+PASS  shield is active
+PASS  overclock forces a gear increase
+PASS  overclock enables one-hit override
+PASS  phase dash activates at gear 3
+PASS  arena stage starts
+PASS  arena wave spawns enemies
+PASS  rootkit boss spawns
+PASS  boss has health
+PASS  shutdown stage starts
+PASS  shutdown wave spawns
+PASS  escape track builds
+PASS  player teleports to escape vector
+--- 41 checks, 1 failures ---
+SMOKE TEST: FAIL
+  - hand returns after the slash
+WARNING: 14 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 6 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

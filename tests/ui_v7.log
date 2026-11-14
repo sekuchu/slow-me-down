@@ -1,0 +1,48 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+=== SLOW ME DOWN UI TEST ===
+PASS  main menu appears
+PASS  app starts in menu state
+PASS  continue disabled without a run
+PASS  skill catalogue contains six gears, ten skills and shield
+PASS  menu music track is active
+PASS  only one music bed plays at a time
+PASS  new game enters playing state
+PASS  HUD renders six gear pips
+PASS  HUD uses the horizontal spam meter
+PASS  world and HUD created
+PASS  HUD gameplay layer visible
+PASS  gameplay music track active
+PASS  speed wind loop is playing
+PASS  pause enters paused state
+PASS  SceneTree is paused
+PASS  pause menu constructed
+PASS  pause releases the mouse
+PASS  pause skills button opens the skill screen
+PASS  skill modal keeps the game paused
+PASS  skill screen closes
+PASS  closing a modal returns to the pause menu
+PASS  pause settings button opens settings
+PASS  settings exposes all primary sliders
+PASS  settings sliders apply immediately
+PASS  settings closes back to pause
+PASS  pause controls button opens controls
+PASS  resume returns to gameplay
+PASS  resume removes the pause menu
+PASS  death enters game over state
+PASS  game over overlay appears
+PASS  death reason stored
+PASS  retry returns to playing
+PASS  retry rebuilds the world
+PASS  return to system menu works
+PASS  system menu restored
+PASS  continue enabled after abandoning an active run
+PASS  continue restores the run
+PASS  pause menu has six actions
+PASS  pause menu signals are isolated per button
+--- 39 checks, 0 failures ---
+UI TEST: PASS
+WARNING: 13 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 4 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

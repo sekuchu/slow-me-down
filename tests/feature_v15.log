@@ -1,0 +1,80 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+=== SLOW ME DOWN FEATURE TEST ===
+PASS  music is completely disabled
+PASS  speed-reactive wind loop loaded
+PASS  gear shift sound loaded
+PASS  wind loop configured to loop
+PASS  rhythm calibration lowers the required spam rate
+PASS  without calibration the raw spam rate is used
+PASS  quick SHIFT tap downshifts one gear
+PASS  holding SHIFT without clicks does not downshift
+PASS  releasing W brakes to a stop
+PASS  S cancels the active gear
+PASS  S brakes to a stop
+PASS  HUD brake state is active
+PASS  S reverses when the player is stationary
+PASS  reverse moves opposite the look direction
+PASS  right click creates a throwable blade
+PASS  throw aim-assist connects from a near miss
+PASS  wide slash reaches an enemy five metres away
+PASS  A/D strafe at full strength while W is held
+PASS  W follows the camera look direction exactly
+PASS  A/D recovers movement after a brake
+PASS  tier 1 fights on the ground
+PASS  jump height scales with speed
+PASS  landing attack stomps the ground
+PASS  E throws the player along a forward arc
+PASS  Q throws the player along a backward arc
+PASS  air-cut wave cleaves the enemies in front
+PASS  grapple attaches to an enemy and reels it
+PASS  grapple auto-slashes the reeled enemy
+PASS  freeze marks a hit without killing
+PASS  marked enemy survives the frozen cuts
+PASS  unfreeze executes the marked enemy
+PASS  enemy death spawns ragdoll gore
+PASS  wall impact punishes high-speed contact
+PASS  wall-run attaches when airborne beside a wall at speed
+PASS  wall jump kicks up and away
+PASS  wall jump preserves gear
+PASS  slide engages at gear speed
+PASS  slide jump launches from the slide
+PASS  slide jump preserves gear
+PASS  parry negates a parryable hit
+PASS  parry stuns the attacker
+PASS  shield absorbs tier 1 swarm damage
+PASS  shield does not absorb tier 3 damage
+PASS  kinetic shockwave clears nearby enemies
+PASS  kinetic shockwave drops the player to base
+PASS  grapple pivot enters cooldown
+PASS  grapple pivot turns the velocity through 90 degrees
+PASS  gear shift leaves digital decoys
+PASS  flow state grants proximity speed bonus
+PASS  phase dash activates at gear 3
+PASS  sonic barrier deletes nearby light projectiles
+PASS  kinetic discharge clears the beam line
+PASS  overclock forces an unlocked-ineligible gear
+PASS  forced overclock sacrifices approximately 85% integrity
+PASS  forced overclock applies one-hit override
+PASS  cinematic hides the gameplay HUD
+PASS  ending the cinematic restores the gameplay HUD
+PASS  arena stage activates
+PASS  first wave spawns hostile enemies
+PASS  rootkit boss spawns
+PASS  rootkit boss has health
+PASS  rootkit boss keeps pace with the player
+PASS  time fracture cannot instant-kill the boss
+PASS  boss death starts the shutdown cinematic
+PASS  shutdown escape stage activates
+PASS  shutdown wave exists
+PASS  shutdown wave gives a real head start
+PASS  player is placed on the escape vector
+PASS  escape portal exists
+PASS  reaching the portal completes the shutdown escape
+PASS  ending screen opens after escape
+--- 71 checks, 0 failures ---
+FEATURE TEST: PASS
+WARNING: 17 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 6 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
